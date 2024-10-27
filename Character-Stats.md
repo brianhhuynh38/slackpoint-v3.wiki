@@ -1,8 +1,8 @@
-# Character Stats and Stat Calculation Formulas
+# Character Stats
 
 The following is a basic rundown and definition of a potential system that can be used to gamify the system. This section will deal with the character stats and formulas and will document the inner workings of each stat and each formula within the system.
 
-## Character Stats
+## Brief Overview of Player Stats
 
 These stats split the different types of attacks into two different types of attacks: Magic and Physical. Strength and Defense primarily deal with physical attacks while Magic and Resistance represent the more ethereal aspects of the proposed battle system. Agility and Luck apply to both types of attacks, not in terms of damage, but in terms of the chance of the attack hitting. The maximum value of each stat should be 99.
 
