@@ -1,0 +1,2 @@
+- [HomePage](https://github.com/brianhhuynh38/slackpoint-v3/wiki)
+- [GameDesign](https://github.com/brianhhuynh38/slackpoint-v3/wiki/Game-Design)
