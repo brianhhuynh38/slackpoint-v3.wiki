@@ -19,9 +19,11 @@ Magical \ Damage: DMG = \lceil{Random(1.0f + (LUK / 100), 1.1f)\ \cdot\ (\frac{(
 $$
 
 ![image](https://github.com/user-attachments/assets/2d7f4140-1329-486f-b574-5a0a8bd98f0a)
+
 **Figure 1:** Graph model of attack formula with a power level of 200, as specified by $z$.
 
 ![image](https://github.com/user-attachments/assets/97e11119-e080-429f-b15b-8f2a2a54d4f2)
+
 **Figure 2:** Graph model of attack formula with a higher power level of 510; serves as a comparison figure to Figure 1.
 
 ## Proposed Hit Rate Calculation
@@ -38,5 +40,6 @@ $$
 Hit \ Rate:\ HitRate = HRM \cdot BaseMoveAccuracy
 $$
 
-![image](https://github.com/user-attachments/assets/53f5237b-eff1-4038-a89a-c1e44bb371af)
+<img src="https://github.com/user-attachments/assets/53f5237b-eff1-4038-a89a-c1e44bb371af">
+
 **Figure 3:** Formula used to calculate the hit rate multiplier set at minimum hit rate
