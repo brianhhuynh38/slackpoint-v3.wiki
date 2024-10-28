@@ -4,18 +4,18 @@ The following are various calculations regarding the battle system, mostly deali
 
 ## Proposed Damage Calculation Formulas
 
-The following are potential damage calculation functions for both physical and magical damage. They essentially perform the same calculation, but with their respective physical and magical values. Each calculation also uses a random factor in which it introduces a variation in possible damage outputs from a multiplier of 1.0 to 1.1. The higher the user's Luck, the higher chance they will have to roll a higher multiplier. The final value is run through a ceiling function so that it always rounds to the highest integer.
+The following are potential damage calculation functions for both physical and magical damage. They essentially perform the same calculation, but with their respective physical and magical values. Each calculation also uses a random factor in which it introduces a variation in possible damage outputs from a multiplier of 1.0 to 1.1. The higher the user's Luck, the higher chance they will have to roll a higher multiplier. The final value is run through a floor function so that it always rounds to the lower integer.
 
 The damage calculation formula uses a variation of a common multiplicative damage formula that is used in a lot of games, such as _SMITE_. Defense and Resistance serve as ways to dampen the amount of damage done to the player. This allows for higher damage and HP values when compared to simpler subtractive implementations where the attack is subtracted by defense to get the difference between them.
 
 Type effectiveness could also be applied to this formula via a $1.5x$ multiplier if desired.
 
 $$
-Physical \ Damage: DMG = \lceil{(Random(1.0f + (LUK / 100), 1.1f)\ \cdot\ (\frac{(Base Power + 2STR)^2}{(Base Power + 2STR) - 5DEF}))}
+Physical \ Damage: DMG = \lfloor{(Random(1.0f + (LUK / 100), 1.1f)\ \cdot\ (\frac{(Base Power + 2STR)^2}{(Base Power + 2STR) - 5DEF}))}
 $$
 
 $$
-Magical \ Damage: DMG = \lceil{Random(1.0f + (LUK / 100), 1.1f)\ \cdot\ (\frac{(Base Power + 2MAG)^2}{(Base Power + 2MAG) - 5RES})}
+Magical \ Damage: DMG = \lfloor{Random(1.0f + (LUK / 100), 1.1f)\ \cdot\ (\frac{(Base Power + 2MAG)^2}{(Base Power + 2MAG) - 5RES})}
 $$
 
 ![image](https://github.com/user-attachments/assets/2d7f4140-1329-486f-b574-5a0a8bd98f0a)
