@@ -1,1 +1,1 @@
-Welcome to the slackpoint-v2-main wiki!
+This is the new documentation for the SlackPointv3 project for CSC 510. Here are design documents related to the iterations planned out for this project. Please use the navigation bar to the right to select which page you would like to view.
