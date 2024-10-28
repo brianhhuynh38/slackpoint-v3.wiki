@@ -1,6 +1,6 @@
 ## Navigation Menu
 
-- [[Home Page]]
+- [[Home]]
 - [[Game Design]]
     - [[Character Stats]]
     - [[Battle Formulas]]
