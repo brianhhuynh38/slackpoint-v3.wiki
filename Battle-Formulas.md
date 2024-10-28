@@ -10,21 +10,25 @@ The damage calculation formula uses a variation of a common multiplicative damag
 
 Type effectiveness could also be applied to this formula via a $1.5x$ multiplier if desired.
 
-$$
-Physical \ Damage: DMG = \lfloor{(Random(1.0f + (LUK / 100), 1.1f)\ \cdot\ (\frac{(Base Power + 2STR)^2}{(Base Power + 2STR) - 5DEF}))}
-$$
+### Physical Damage:
 
 $$
-Magical \ Damage: DMG = \lfloor{Random(1.0f + (LUK / 100), 1.1f)\ \cdot\ (\frac{(Base Power + 2MAG)^2}{(Base Power + 2MAG) - 5RES})}
+DMG = \Biggl\lfloor{Random\bigl(1.0f + (LUK / 100), 1.1f\bigr)\ \cdot\ \biggl(\frac{(Base Power + 2STR)^2}{(Base Power + 2STR) - 5DEF}\biggr)}\Biggr\rfloor
+$$
+
+### Magical Damage:
+
+$$
+DMG = \Biggl\lfloor{Random\bigl(1.0f + (LUK / 100), 1.1f\bigr)\ \cdot\ \biggl(\frac{(Base Power + 2MAG)^2}{(Base Power + 2MAG) - 5RES}\biggr)}\Biggr\rfloor
 $$
 
 ![image](https://github.com/user-attachments/assets/2d7f4140-1329-486f-b574-5a0a8bd98f0a)
 
-**Figure 1:** Graph model of attack formula with a power level of 200, as specified by $z$.
+**Figure 1:** Graph model of attack formula with a defense level of 200, as specified by $z$.
 
 ![image](https://github.com/user-attachments/assets/97e11119-e080-429f-b15b-8f2a2a54d4f2)
 
-**Figure 2:** Graph model of attack formula with a higher power level of 510; serves as a comparison figure to Figure 1.
+**Figure 2:** Graph model of attack formula with a higher defense level of 510; serves as a comparison figure to Figure 1.
 
 ## Proposed Hit Rate Calculation
 
