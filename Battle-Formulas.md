@@ -11,11 +11,11 @@ The damage calculation formula uses a variation of a common multiplicative damag
 Type effectiveness could also be applied to this formula via a $1.5x$ multiplier if desired.
 
 $$
-Physical \ Damage: DMG = \lceil{(Random(1.0f + (LUK / 100), 1.1f)\ \cdot\ (\frac{(Base Power + STR)^2}{(Base Power + STR) - DEF}))}
+Physical \ Damage: DMG = \lceil{(Random(1.0f + (LUK / 100), 1.1f)\ \cdot\ (\frac{(Base Power + 2STR)^2}{(Base Power + 2STR) - 5DEF}))}
 $$
 
 $$
-Magical \ Damage: DMG = \lceil{Random(1.0f + (LUK / 100), 1.1f)\ \cdot\ (\frac{(Base Power + MAG)^2}{(Base Power + MAG) - RES})}
+Magical \ Damage: DMG = \lceil{Random(1.0f + (LUK / 100), 1.1f)\ \cdot\ (\frac{(Base Power + 2MAG)^2}{(Base Power + 2MAG) - 5RES})}
 $$
 
 ![image](https://github.com/user-attachments/assets/2d7f4140-1329-486f-b574-5a0a8bd98f0a)
