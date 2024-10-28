@@ -36,12 +36,16 @@ The following formulas calculate a multiplier that is applied to the hit rate of
 
 This hit rate calculation is loosely based off of the hit rate calculation of Shin Megami Tensei V, which implements a much more in-depth hit rate calculation system based on its stat modification mechanics through passive abilities and active skills. More information on this source can be found here: [Combat Calculation in Shin Megami Tensei V: Vengeance](https://steamcommunity.com/sharedfiles/filedetails/?id=3279836265). This implementation is a much simpler version of the system presented in the source, but is designed to better fit the implementation for this project and its more rudimentary mechanics.
 
-$$
-Hit \ Rate \ Multiplier:\ HRM =\ \frac{\left(user_{AGL}\ \right)\ +\ \left(user_{LUK}\ \cdot\ 0.3\right)\ +\ 128.7}{\left(target_{AGL}\right)\ +\ \left(target_{LUK}\cdot\ 0.3\right)+\ 128.7}
-$$
+### Hit Rate Multiplier:
 
 $$
-Hit \ Rate:\ HitRate = HRM \cdot BaseMoveAccuracy
+HRM =\ \frac{\left(user_{AGL}\ \right)\ +\ \left(user_{LUK}\ \cdot\ 0.3\right)\ +\ 128.7}{\left(target_{AGL}\right)\ +\ \left(target_{LUK}\cdot\ 0.3\right)+\ 128.7}
+$$
+
+### Hit Rate:
+
+$$
+HitRate = \bigl\lceil HRM \cdot BaseMoveAccuracy\bigr\rceil
 $$
 
 <img src="https://github.com/user-attachments/assets/53f5237b-eff1-4038-a89a-c1e44bb371af">
