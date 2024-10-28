@@ -34,7 +34,7 @@ $$
 
 The following formulas calculate a multiplier that is applied to the hit rate of a given move, then the actual hit rate using the multiplier as a basis. The multiplier formula was created so that the smallest the multiplier can get is 0.5x, meaning that the hit rate can only be halved, at best, when applying the user and target's agilities together. Conversely, the maximum that the multiplier can go is 2.0x.
 
-This hit rate calculation is loosely based off of the hit rate calculation of Shin Megami Tensei V, which implements a much more in-depth hit rate calculation system based on its stat modification mechanics through passive abilities and active skills. More information on this source can be found here: [Combat Calculation in Shin Megami Tensei V: Vengeance](https://steamcommunity.com/sharedfiles/filedetails/?id=3279836265). This implementation is a much simpler version of the system presented in the source, but is designed to better fit the implementation for this project and its more rudimentary mechanics.
+This hit rate calculation is loosely based off of the hit rate calculation of Shin Megami Tensei V<sup> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3279836265">[1]</a></sup>, which implements a much more in-depth hit rate calculation system based on its stat modification mechanics through passive abilities and active skills. This implementation is a much simpler version of the system presented in the source, but is designed to better fit the implementation for this project and its more rudimentary mechanics.
 
 ### Hit Rate Multiplier:
 
