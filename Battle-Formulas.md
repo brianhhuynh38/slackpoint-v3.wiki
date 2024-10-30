@@ -55,3 +55,11 @@ $$
 **Figure 3:** Formula used to calculate the hit rate multiplier set at minimum hit rate
 
 Feel free to experiment and play with the model [here](https://www.desmos.com/calculator/mxy1gv0vzm).
+
+## Healing Calculation Formula
+
+Any healing moves will be very simple in nature. Each healing move is still represented the same way in which all other moves are, but will always heal a specific percentage of health rather than undergo any complex calculation:
+
+$$
+HealPower = (BasePower / 100) * user_{MAXHP}
+$$
