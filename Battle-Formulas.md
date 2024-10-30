@@ -22,6 +22,8 @@ $$
 DMG = \Biggl\lfloor{Random\bigl(1.0f + (LUK / 100), 1.1f\bigr)\ \cdot\ \biggl(\frac{(Base Power + 2MAG)^2}{(Base Power + 2MAG) - 5RES}\biggr)}\Biggr\rfloor
 $$
 
+Of course, the formula here does not account for everything as the denominator could be 0 or be presented with negative values, which would apply negative damage to the opponent. The code employs several checks in order to ensure that the minimum damage that can be done is 1, as well as taking the absolute value of the damage if the target's defense happens to be negative. This ensures that the damage done to the opponent isn't calculated as being very little despite their severely reduced defense.
+
 ![image](https://github.com/user-attachments/assets/2d7f4140-1329-486f-b574-5a0a8bd98f0a)
 
 **Figure 1:** Graph model of attack formula with a defense level of 200, as specified by $z$.
@@ -51,3 +53,5 @@ $$
 <img src="https://github.com/user-attachments/assets/53f5237b-eff1-4038-a89a-c1e44bb371af">
 
 **Figure 3:** Formula used to calculate the hit rate multiplier set at minimum hit rate
+
+Feel free to experiment and play with the model [here](https://www.desmos.com/calculator/mxy1gv0vzm).
