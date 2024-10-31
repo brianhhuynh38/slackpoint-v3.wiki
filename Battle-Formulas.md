@@ -13,13 +13,13 @@ Type effectiveness could also be applied to this formula via a $1.5x$ multiplier
 ### Physical Damage:
 
 $$
-DMG = \Biggl\lfloor{Random\bigl(1.0f + (LUK / 100), 1.1f\bigr)\ \cdot\ \biggl(\frac{(Base Power + 2STR)^2}{(Base Power + 2STR) - 5DEF}\biggr)}\Biggr\rfloor
+DMG = \Biggl\lfloor{Random\bigl(1.0f + (LUK / 1000), 1.1f\bigr)\ \cdot\ \biggl(\frac{(Base Power + 2STR)^2}{(Base Power + 2STR) - 5DEF}\biggr)}\Biggr\rfloor
 $$
 
 ### Magical Damage:
 
 $$
-DMG = \Biggl\lfloor{Random\bigl(1.0f + (LUK / 100), 1.1f\bigr)\ \cdot\ \biggl(\frac{(Base Power + 2MAG)^2}{(Base Power + 2MAG) - 5RES}\biggr)}\Biggr\rfloor
+DMG = \Biggl\lfloor{Random\bigl(1.0f + (LUK / 1000), 1.1f\bigr)\ \cdot\ \biggl(\frac{(Base Power + 2MAG)^2}{(Base Power + 2MAG) - 5RES}\biggr)}\Biggr\rfloor
 $$
 
 Of course, the formula here does not account for everything as the denominator could be 0 or be presented with negative values, which would apply negative damage to the opponent. The code employs several checks in order to ensure that the minimum damage that can be done is 1, as well as taking the absolute value of the damage if the target's defense happens to be negative. This ensures that the damage done to the opponent isn't calculated as being very little despite their severely reduced defense.
