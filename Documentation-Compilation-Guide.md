@@ -1,7 +1,5 @@
-Certainly! I'll provide the content formatted specifically for the GitHub wiki, ensuring that all the links work correctly. You can copy and paste this directly into your GitHub wiki text box.
 
 ---
-
 # Building and Updating the Documentation
 
 This guide provides instructions on how to compile and display the project's documentation, as well as an overview of the syntax used for generating it. The documentation is built using **Sphinx** and written in **reStructuredText** (reST).
