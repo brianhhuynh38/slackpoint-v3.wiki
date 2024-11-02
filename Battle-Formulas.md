@@ -38,6 +38,8 @@ The following formulas calculate a multiplier that is applied to the hit rate of
 
 This hit rate calculation is loosely based off of the hit rate calculation of Shin Megami Tensei V<sup> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3279836265">[1]</a></sup>, which implements a much more in-depth hit rate calculation system based on its stat modification mechanics through passive abilities and active skills. This implementation is a much simpler version of the system presented in the source, but is designed to better fit the implementation for this project and its more rudimentary mechanics.
 
+Like the calculation for damage, the hit rate function also employs several checks in order to avoid 0 denominators, setting it equal to 1 in the event that would happen. Additionally, though the function supports the use of negative stats, the minimum it can handle is -99 in both agility and luck since the 128.7 comes from the addition of the max normal values of agility and luck at their respective base max values.
+
 ### Hit Rate Multiplier:
 
 $$
@@ -54,7 +56,7 @@ $$
 
 **Figure 3:** Formula used to calculate the hit rate multiplier set at minimum hit rate
 
-Feel free to experiment and play with the model [here](https://www.desmos.com/calculator/mxy1gv0vzm).
+Feel free to experiment and play with the models [here](https://www.desmos.com/calculator/mxy1gv0vzm).
 
 ## Healing Calculation Formula
 
