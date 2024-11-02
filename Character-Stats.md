@@ -31,11 +31,16 @@ User: {
 }
 ```
 
-Proposed New Model:
+New Model:
 ```
 User: {
     user_id: int,
     slack_user_id: string,
+    player_id: int
+}
+
+Player: {
+    player_id: int,
     max_hp: int,
     max_mp: int,
     str: int,
@@ -46,6 +51,7 @@ User: {
     luk: int,
     points_to_allocate: int
 }
+
 ```
 
-This is a basic model that just holds character data; it should be updated to include other attributes, such as moves. These stats can probably be initialized to default values of 5 in everything when using some kind of `/create_character` command. The menu from this command should take inspiration from the `/create_task` command used to initialize tasks. From there, players can allocate any points they get to their stats as a means to make themselves stronger.
+The `User` model should now hold a `ForeignKey` to identify the Player that they are associated with. This also means that a `User` can choose not to participate in deeper gamification should they wish not to. The player acts as a data container that any component should have access to should they have access to a user's Slack ID. This makes it easy to obtain the necessary statistical data needed.
